@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Horya | Pilates clássico em Caruaru</title>
+<meta name="description" content="Pilates clássico em Caruaru com turmas de até 4 alunos, avaliação individual e atendimento humanizado. Movimento para viver sem dor.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="img/simbolo.png">
+<style>
+@font-face{font-family:'Manrope';src:url(fontes/manrope-latin.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Lora';src:url(fontes/lora-italico.woff) format('woff');font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:'Lora';src:url(fontes/lora.woff) format('woff');font-weight:400 700;font-display:swap}
+:root{
+  --preto:#141210;--carvao:#1E1B18;--laranja:#EE7D1E;--laranja-esc:#C9620D;
+  --creme:#F7EFE4;--areia:#EFE3D2;--oliva:#4F5B2E;--oliva-esc:#3A4421;--texto:#2A2622;--suave:#6F665D;
+  --sans:'Manrope',system-ui,-apple-system,sans-serif;--serif:'Lora',Georgia,serif;--curva:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:72px}
+body{background:var(--creme);color:var(--texto);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none;padding:0}
+.w{width:min(1180px,100% - 48px);margin-inline:auto}
+.rot{font-size:12.5px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--laranja)}
+h1,h2,h3{font-weight:800;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(36px,4.6vw,58px);margin-top:16px}
+h1 i,h2 i,h3 i{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.01em;color:var(--laranja)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:800;font-size:15px;transition:transform .3s var(--curva),background .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn-lar{background:var(--laranja);color:#fff}.btn-lar:hover{background:var(--laranja-esc)}
+.btn-linha{border:1.5px solid currentColor}
+.btn svg{width:20px;height:20px}
+.sec{padding:120px 0}
+
+/* topo */
+.topo{position:fixed;inset:0 0 auto;z-index:30;padding:20px 0;transition:background .4s,padding .4s}
+.topo.solido{background:rgba(20,18,16,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);padding:10px 0}
+.topo .w{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.topo .logo img{height:48px;width:auto;transition:height .4s}
+.topo.solido .logo img{height:40px}
+.topo nav{display:flex;gap:28px;color:var(--creme);font-weight:700;font-size:14.5px}
+.topo nav a{opacity:.8}.topo nav a:hover{opacity:1;color:var(--laranja)}
+.topo .btn{padding:11px 20px;font-size:14px}
+.menu-bt{display:none;width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(247,239,228,.5);background:none;color:var(--creme);cursor:pointer;place-content:center;gap:5px}
+.menu-bt span{display:block;width:18px;height:2px;background:currentColor;border-radius:2px}
+.menu-cel{position:fixed;inset:0;z-index:40;background:var(--preto);color:var(--creme);padding:100px 28px 40px;display:flex;flex-direction:column;gap:4px;transform:translateY(-100%);visibility:hidden;transition:transform .5s var(--curva),visibility 0s .5s}
+.menu-cel.aberto{transform:none;visibility:visible;transition:transform .5s var(--curva)}
+.menu-cel a{font-size:34px;font-weight:800;letter-spacing:-.03em;line-height:1.4}
+.menu-cel .btn{margin-top:24px;align-self:flex-start;font-size:15px;letter-spacing:0}
+.menu-cel button{position:absolute;top:24px;right:22px;background:none;border:1.5px solid rgba(247,239,228,.4);color:var(--creme);border-radius:999px;padding:10px 18px;font:800 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+
+/* hero */
+.hero{background:var(--preto);color:var(--creme);position:relative;overflow:hidden;padding:150px 0 90px}
+.hero::before{content:"";position:absolute;width:760px;height:760px;right:-200px;top:-180px;border-radius:50%;background:radial-gradient(circle,rgba(238,125,30,.28),transparent 65%)}
+.hero .w{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:center}
+.hero h1{font-size:clamp(46px,6vw,84px);margin-top:20px}
+.hero p.sub{font-size:19px;opacity:.82;max-width:44ch;margin-top:24px}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero .btn-linha{color:var(--creme)}
+.selos{display:flex;flex-wrap:wrap;gap:30px;margin-top:46px;padding-top:28px;border-top:1px solid rgba(247,239,228,.15)}
+.selos li b{display:block;font-size:30px;font-weight:800;letter-spacing:-.03em;color:var(--laranja);line-height:1}
+.selos li span{font-size:14px;opacity:.75}
+.hero .foto{position:relative}
+.hero .foto img{width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 60%;border-radius:260px 260px 24px 24px}
+.hero .foto::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--laranja);border-radius:260px 260px 24px 24px;z-index:-1}
+.hero .foto .tag{position:absolute;left:-30px;bottom:44px;background:var(--creme);color:var(--texto);padding:14px 18px;border-radius:16px;display:flex;gap:12px;align-items:center;box-shadow:0 20px 40px rgba(0,0,0,.3)}
+.hero .foto .tag img{width:46px;height:46px;border-radius:50%;aspect-ratio:auto;object-fit:cover}
+.hero .foto .tag b{display:block;font-size:15px}
+.hero .foto .tag span{font-size:13px;color:var(--suave)}
+
+/* faixa */
+.faixa{background:var(--laranja);color:#fff;overflow:hidden;padding:18px 0}
+.faixa ul{display:flex;gap:44px;white-space:nowrap;width:max-content;animation:rola 30s linear infinite;font-weight:800;font-size:18px;letter-spacing:-.01em}
+.faixa li{display:flex;align-items:center;gap:44px}
+.faixa li::after{content:"✦";font-size:14px;opacity:.7}
+@keyframes rola{to{transform:translateX(-50%)}}
+
+/* focos */
+.cab{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.cab p{max-width:46ch;color:var(--suave)}
+.focos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.foco{background:#fff;border-radius:22px;padding:30px 28px;border:1px solid var(--areia);transition:transform .4s var(--curva),box-shadow .4s}
+.foco:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(20,18,16,.08)}
+.foco .n{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--laranja)}
+.foco h3{font-size:24px;margin-top:10px}
+.foco p{color:var(--suave);font-size:15.5px;margin-top:8px}
+.focos .destaque{background:var(--oliva);color:var(--creme);border-color:var(--oliva)}
+.focos .destaque p{color:rgba(247,239,228,.8)}
+.focos .destaque .n{color:#F6B676}
+.nota{font-size:14px;color:var(--suave);margin-top:24px}
+
+/* dani */
+.dani{background:var(--carvao);color:var(--creme)}
+.dani .w{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:80px;align-items:center}
+.dani .foto{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5}
+.dani .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.dani p{margin-top:18px;font-size:18px;opacity:.85;max-width:52ch}
+.dani blockquote{margin-top:34px;padding:26px 28px;border-radius:20px;background:rgba(247,239,228,.06);border-left:3px solid var(--laranja);font-family:var(--serif);font-style:italic;font-size:clamp(20px,2vw,25px);line-height:1.4}
+.dani blockquote footer{font-family:var(--sans);font-style:normal;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-top:12px;opacity:.65}
+.marcas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.marcas span{border:1px solid rgba(247,239,228,.25);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:700}
+
+/* como funciona */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:54px;border-top:2px solid var(--texto)}
+.passo{padding:30px 30px 0 0}
+.passo+.passo{padding-left:30px;border-left:1px solid rgba(42,38,34,.15)}
+.passo .n{font-size:64px;font-weight:800;letter-spacing:-.05em;line-height:1;color:var(--laranja)}
+.passo h3{font-size:24px;margin-top:14px}
+.passo p{color:var(--suave);margin-top:8px;font-size:15.5px}
+
+/* espaço */
+.espaco{background:var(--areia)}
+.espaco .grade{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-top:54px}
+.espaco .grade img{width:100%;height:100%;object-fit:cover;border-radius:22px}
+.espaco .grade .a{aspect-ratio:654/543}
+.espaco .lado{display:grid;gap:18px;align-content:end}
+.espaco .lado .itens{background:#fff;border-radius:22px;padding:30px;display:grid;gap:14px;font-weight:700}
+.espaco .lado .itens li{display:flex;gap:12px;align-items:center}
+.espaco .lado .itens li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--laranja);flex:none}
+.espaco .lado img{min-height:0}
+.espaco .frase{background:var(--preto);color:var(--creme);border-radius:22px;padding:30px;font-family:var(--serif);font-style:italic;font-size:24px;line-height:1.3}
+.espaco .frase span{display:block;font-family:var(--sans);font-style:normal;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--laranja);margin-top:12px}
+
+/* depoimentos */
+.deps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.dep{background:#fff;border-radius:22px;padding:30px;border:1px solid var(--areia);display:flex;flex-direction:column;gap:16px}
+.dep .est{color:var(--laranja);letter-spacing:.15em}
+.dep p{font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.5}
+.dep span{margin-top:auto;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--suave)}
+.google{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-weight:700}
+.google b{font-size:26px;color:var(--laranja)}
+
+/* info */
+.info .w{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cartao{border-radius:24px;padding:44px;display:flex;flex-direction:column}
+.cartao h2{font-size:clamp(32px,3.4vw,44px)}
+.horas{background:#fff;border:1px solid var(--areia)}
+.horas ul{margin-top:28px}
+.horas li{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px dashed rgba(42,38,34,.2);font-size:16.5px}
+.horas li b{font-weight:700}
+.horas li span{color:var(--laranja-esc);font-weight:800;font-variant-numeric:tabular-nums}
+.horas li.fechado span{color:var(--suave);font-weight:500}
+.horas .obs{font-size:14px;color:var(--suave);margin:18px 0 26px}
+.horas .btn{margin-top:auto;align-self:flex-start;color:var(--texto)}
+.local{background:var(--oliva);color:var(--creme)}
+.local .rot{color:#F6B676}
+.local h2 i{color:#F6B676}
+.local address{font-style:normal;font-size:19px;margin-top:22px;opacity:.9}
+.local .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto;padding-top:34px}
+.local .btn-linha{color:var(--creme)}
+
+/* final */
+.final{background:var(--preto);color:var(--creme);text-align:center;padding:130px 0;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;width:700px;height:700px;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(238,125,30,.22),transparent 65%)}
+.final .w{position:relative}
+.final img{width:80px;margin:0 auto 26px}
+.final h2{font-size:clamp(40px,5.6vw,74px);max-width:15ch;margin-inline:auto}
+.final p{opacity:.8;margin:20px auto 0;max-width:44ch;font-size:18px}
+.final .btn{margin-top:34px}
+
+footer.rodape{background:var(--preto);color:rgba(247,239,228,.7);padding:60px 0 30px;font-size:14.5px;border-top:1px solid rgba(247,239,228,.1)}
+.rodape .w{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}
+.rodape img{height:52px;width:auto}
+.rodape .frase{margin-top:14px;font-family:var(--serif);font-style:italic;font-size:18px;color:var(--creme)}
+.rodape h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--laranja);margin-bottom:14px}
+.rodape li{margin-bottom:8px}
+.rodape a:hover{color:#fff}
+.rodape .credito{grid-column:1/-1;border-top:1px solid rgba(247,239,228,.1);padding-top:22px;margin-top:10px;font-size:12.5px;opacity:.7;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.flutuante{position:fixed;right:20px;bottom:20px;z-index:20;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.flutuante svg{width:30px;height:30px}
+
+.ap{opacity:0;transform:translateY(26px);transition:opacity .9s var(--curva),transform .9s var(--curva)}
+.ap.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.ap{opacity:1;transform:none;transition:none}.faixa ul{animation:none}html{scroll-behavior:auto}}
+
+@media (max-width:900px){
+  .topo nav,.bt-topo{display:none!important}
+  .menu-bt{display:grid}
+  .topo .logo img{height:40px}
+  .hero{padding:120px 0 60px}
+  .hero .w,.dani .w,.info .w{grid-template-columns:1fr;gap:48px}
+  .hero .foto{max-width:460px;margin-inline:auto 18px}
+  .hero .foto .tag{left:-10px}
+  .sec{padding:84px 0}
+  .focos,.deps{grid-template-columns:1fr}
+  .passos{grid-template-columns:1fr;border-top:0}
+  .passo,.passo+.passo{padding:26px 0;border-left:0;border-top:2px solid var(--texto)}
+  .espaco .grade{grid-template-columns:1fr}
+  .dani .foto{aspect-ratio:1/1}
+  .dani .ap:last-child{order:-1}
+  .espaco .grade .a{display:none}
+  .cartao{padding:32px 24px}
+  .rodape .w{grid-template-columns:1fr 1fr;gap:30px}
+  .rodape .w>div:first-child{grid-column:1/-1}
+}
+@media (max-width:520px){
+  .w{width:calc(100% - 40px)}
+  .hero h1{font-size:44px}
+  .hero .acoes{flex-direction:column}
+  .selos{gap:22px}
+  .selos li b{font-size:26px}
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="w">
+    <a class="logo" href="#inicio" aria-label="Studio Horya, início"><img src="img/logo-claro.png" alt="Studio Horya"></a>
+    <nav aria-label="Navegação"><a href="#focos">Para quem é</a><a href="#dani">A Dani</a><a href="#como">Como funciona</a><a href="#espaco">O espaço</a><a href="#horarios">Horários</a></nav>
+    <a class="btn btn-lar bt-topo" href="https://wa.me/5581998940737?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Studio%20Horya%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação</a>
+    <button class="menu-bt" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-cel"><span></span><span></span></button>
+  </div>
+</header>
+<div class="menu-cel" id="menu-cel" aria-hidden="true">
+  <a href="#focos">Para quem é</a><a href="#dani">A Dani</a><a href="#como">Como funciona</a><a href="#espaco">O espaço</a><a href="#depoimentos">Depoimentos</a><a href="#horarios">Horários</a>
+  <a class="btn btn-lar" href="https://wa.me/5581998940737?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Studio%20Horya%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+  <button type="button" data-fechar>Fechar</button>
+</div>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="w">
+      <div>
+        <p class="rot">Pilates clássico · Caruaru</p>
+        <h1>Movimento para viver <i>sem dor.</i></h1>
+        <p class="sub">Pilates clássico com avaliação individual, turmas de até 4 alunos e um olhar atento às dores e aos limites de cada corpo.</p>
+        <div class="acoes">
+          <a class="btn btn-lar" href="https://wa.me/5581998940737?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Studio%20Horya%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg>Agendar avaliação</a>
+          <a class="btn btn-linha" href="#focos">Conhecer o studio</a>
+        </div>
+        <ul class="selos">
+          <li><b>5,0</b><span>de nota no Google</span></li>
+          <li><b>até 4</b><span>alunos por turma</span></li>
+          <li><b>+8 anos</b><span>de experiência</span></li>
+        </ul>
+      </div>
+      <div class="foto">
+        <img src="img/estudio.jpg" alt="Interior do Studio Horya com aparelhos de pilates clássico">
+        <div class="tag"><img src="img/dani-perfil.png" alt=""><div><b>Dani Pessoa</b><span>Pilates clássico · +8 anos de experiência</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="faixa" aria-hidden="true"><ul>
+    <li>Coluna e dores nas costas</li><li>Terceira idade</li><li>Gestantes</li><li>Diástase</li><li>Ventosaterapia</li><li>Liberação miofascial</li>
+    <li>Coluna e dores nas costas</li><li>Terceira idade</li><li>Gestantes</li><li>Diástase</li><li>Ventosaterapia</li><li>Liberação miofascial</li>
+  </ul></div>
+
+  <section class="sec" id="focos">
+    <div class="w">
+      <div class="cab ap">
+        <div><p class="rot">Para quem é</p><h2>Pilates personalizado para <i>cada fase da vida.</i></h2></div>
+        <p>Cada aluno chega com uma história e um objetivo. As aulas são adaptadas ao seu corpo, ao seu ritmo e ao que você precisa cuidar.</p>
+      </div>
+      <div class="focos">
+        <article class="foco destaque ap"><span class="n">01</span><h3>Coluna e dores nas costas</h3><p>Exercícios para fortalecer, alinhar e trazer mais conforto para o dia a dia.</p></article>
+        <article class="foco ap"><span class="n">02</span><h3>Terceira idade</h3><p>Mais equilíbrio, força e autonomia, com segurança em cada movimento.</p></article>
+        <article class="foco ap"><span class="n">03</span><h3>Gestantes</h3><p>Aulas adaptadas para acompanhar o corpo durante a gestação.</p></article>
+        <article class="foco ap"><span class="n">04</span><h3>Diástase</h3><p>Trabalho focado no fortalecimento do abdômen e do core.</p></article>
+        <article class="foco ap"><span class="n">05</span><h3>Ventosaterapia</h3><p>Um recurso a mais para aliviar tensões e complementar as aulas.</p></article>
+        <article class="foco ap"><span class="n">06</span><h3>Liberação miofascial</h3><p>Técnica para soltar a musculatura e melhorar a mobilidade.</p></article>
+      </div>
+      <p class="nota ap">Gestantes e pessoas com condições de saúde específicas devem praticar com liberação médica.</p>
+    </div>
+  </section>
+
+  <section class="sec dani" id="dani">
+    <div class="w">
+      <div class="foto ap"><img src="img/dani-retrato.jpg" alt="Dani Pessoa no Studio Horya" loading="lazy"></div>
+      <div class="ap">
+        <p class="rot">Quem conduz</p>
+        <h2>Dani Pessoa: <i>movimento cura.</i></h2>
+        <p>Formada em Educação Física pela Asces, com formação em pilates clássico, a Dani trabalha há mais de 8 anos na área e é especialista em tratar dores na coluna. Hoje é pós-graduanda em Neurociência da Dor.</p>
+        <p>Seu compromisso é ajudar as pessoas a terem a qualidade de vida de volta, com aulas acompanhadas de perto, correções individuais e respeito ao tempo de cada aluno.</p>
+        <blockquote>“Quantas vezes me salvou das dores. Com você realmente podemos dizer que movimento cura!”<footer>Aluna · comentário no Instagram</footer></blockquote>
+        <div class="marcas"><span>Educação Física · Asces</span><span>Pilates clássico</span><span>Dores na coluna</span><span>Neurociência da Dor</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="como">
+    <div class="w">
+      <div class="cab ap">
+        <div><p class="rot">Como funciona</p><h2>Começar é <i>simples.</i></h2></div>
+        <p>Mesmo que você nunca tenha feito pilates ou esteja há muito tempo parado.</p>
+      </div>
+      <ol class="passos">
+        <li class="passo ap"><span class="n">01</span><h3>Avaliação individual</h3><p>Entendemos sua história, suas dores e o que você quer conquistar.</p></li>
+        <li class="passo ap"><span class="n">02</span><h3>Turma de até 4 alunos</h3><p>Você escolhe o horário e treina com acompanhamento de perto.</p></li>
+        <li class="passo ap"><span class="n">03</span><h3>Evolução no seu ritmo</h3><p>Exercícios ajustados conforme seu corpo responde, aula a aula.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec espaco" id="espaco">
+    <div class="w">
+      <div class="cab ap">
+        <div><p class="rot">O espaço</p><h2>Um studio pensado para <i>cuidar de você.</i></h2></div>
+        <p>Ambiente tranquilo, organizado e com a estrutura completa dos aparelhos do pilates clássico.</p>
+      </div>
+      <div class="grade ap">
+        <img class="a" src="img/dani-reformer.jpg" alt="Sala com reformers e cadillac" loading="lazy">
+        <div class="lado">
+          <p class="frase">“Cada detalhe desse espaço foi pensado pra cuidar de você.”<span>Studio Horya</span></p>
+          <ul class="itens"><li>Reformer, cadillac, chair e barrels</li><li>Turmas de até 4 alunos</li><li>Ambiente tranquilo e organizado</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="depoimentos">
+    <div class="w">
+      <div class="cab ap">
+        <div><p class="rot">Depoimentos</p><h2>Quem pratica, <i>recomenda.</i></h2></div>
+        <p class="google"><b>5,0</b> de nota no Google</p>
+      </div>
+      <div class="deps">
+        <figure class="dep ap"><span class="est" aria-label="5 estrelas">★★★★★</span><p>“A instrutora é extremamente atenciosa, competente e passa muita segurança nas aulas.”</p><span>Aluna · Google</span></figure>
+        <figure class="dep ap"><span class="est" aria-label="5 estrelas">★★★★★</span><p>“Atendimento humanizado, profissional incrível, foco na individualidade de cada paciente.”</p><span>Aluna · Google</span></figure>
+        <figure class="dep ap"><span class="est" aria-label="5 estrelas">★★★★★</span><p>“Corrigem os movimentos e respeitam os limites individuais. O ambiente é acolhedor.”</p><span>Aluna · Google</span></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec info" id="horarios" style="padding-top:0">
+    <div class="w">
+      <div class="cartao horas ap">
+        <p class="rot">Horários</p>
+        <h2>Aulas desde as <i>6h da manhã.</i></h2>
+        <ul>
+          <li><b>Segunda a quinta</b><span>6h às 19h</span></li>
+          <li><b>Sexta</b><span>6h às 18h</span></li>
+          <li class="fechado"><b>Sábado e domingo</b><span>Fechado</span></li>
+        </ul>
+        <p class="obs">Os horários de cada turma são combinados pelo WhatsApp, conforme a disponibilidade.</p>
+        <a class="btn btn-linha" href="https://wa.me/5581998940737?text=Ol%C3%A1!%20Quais%20hor%C3%A1rios%20de%20turma%20est%C3%A3o%20dispon%C3%ADveis%3F" target="_blank" rel="noopener">Consultar turmas</a>
+      </div>
+      <div class="cartao local ap">
+        <p class="rot">Onde estamos</p>
+        <h2>Em Nossa Senhora <i>das Dores.</i></h2>
+        <address>Rua São Roque, 91 B · Nossa Senhora das Dores<br>Caruaru, PE</address>
+        <div class="acoes">
+          <a class="btn btn-lar" href="https://wa.me/5581998940737" target="_blank" rel="noopener">(81) 99894-0737</a>
+          <a class="btn btn-linha" href="https://www.google.com/maps/search/?api=1&query=Rua%20S%C3%A3o%20Roque%2C%2091%2C%20Nossa%20Senhora%20das%20Dores%2C%20Caruaru%20-%20PE" target="_blank" rel="noopener">Como chegar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="w ap">
+      <img src="img/simbolo.png" alt="">
+      <h2>Seu corpo merece um <i>novo começo.</i></h2>
+      <p>Agende sua avaliação individual e descubra o pilates no seu ritmo.</p>
+      <a class="btn btn-lar" href="https://wa.me/5581998940737?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Studio%20Horya%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="w">
+    <div><img src="img/logo-claro.png" alt="Studio Horya"><p class="frase">Movimento, saúde e cuidado.</p></div>
+    <div><h4>Contato</h4><ul><li><a href="https://wa.me/5581998940737" target="_blank" rel="noopener">WhatsApp (81) 99894-0737</a></li><li><a href="https://www.instagram.com/studio.horya/" target="_blank" rel="noopener">@studio.horya</a></li><li>Rua São Roque, 91 B<br>Caruaru, PE</li></ul></div>
+    <div><h4>Horários</h4><ul><li>Seg. a qui. · 6h às 19h</li><li>Sex. · 6h às 18h</li><li>Sáb. e dom. · Fechado</li></ul></div>
+    <p class="credito"><span>© 2026 Studio Horya · Caruaru</span><span>Prévia desenvolvida por Byte &amp; Forma · byteeforma.com.br</span></p>
+  </div>
+</footer>
+
+<a class="flutuante" href="https://wa.me/5581998940737" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg></a>
+
+<script>
+(function(){
+  var topo=document.querySelector('.topo'),menu=document.getElementById('menu-cel'),bt=document.querySelector('.menu-bt');
+  function rolar(){topo.classList.toggle('solido',scrollY>60)}
+  addEventListener('scroll',rolar,{passive:true});rolar();
+  function abrir(v){menu.classList.toggle('aberto',v);menu.setAttribute('aria-hidden',String(!v));bt.setAttribute('aria-expanded',String(v));document.body.style.overflow=v?'hidden':''}
+  bt.addEventListener('click',function(){abrir(true)});
+  menu.querySelector('[data-fechar]').addEventListener('click',function(){abrir(false)});
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){abrir(false)})});
+  addEventListener('keydown',function(e){if(e.key==='Escape')abrir(false)});
+  var els=document.querySelectorAll('.ap');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
